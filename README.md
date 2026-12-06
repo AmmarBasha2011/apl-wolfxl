@@ -24,7 +24,7 @@ pip install wolfxl
 
 ## الكلمات اللي بتضيفها
 
-**1371 عنصراً عربياً** (الدوال: 1022، الثوابت: 349).
+**1363 عنصراً عربياً** (الدوال: 1020، الثوابت: 343).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -500,8 +500,6 @@ pip install wolfxl
 | `ولفكسل_ديسكريبتورس_يكسيل_ونيفيرسال_ميسور` | `wolfxl.descriptors.excel.UniversalMeasure` | دالة |
 | `ولفكسل_ديسكريبتورس_يكسيل_يكستينسيون` | `wolfxl.descriptors.excel.Extension` | دالة |
 | `ولفكسل_ديسكريبتورس_يكسيل_يكستينسيون_قائمة` | `wolfxl.descriptors.excel.ExtensionList` | دالة |
-| `ولفكسل_ريبورت_اكتب_ريبورت` | `wolfxl.report.write_report` | دالة |
-| `ولفكسل_ريبورت_مين` | `wolfxl.report.main` | دالة |
 | `ولفكسل_ريدير_دراوينجس_جد_يماجيس` | `wolfxl.reader.drawings.find_images` | دالة |
 | `ولفكسل_ريدير_سترينجس_اقرأ_ريتش_نص` | `wolfxl.reader.strings.read_rich_text` | دالة |
 | `ولفكسل_ريدير_سترينجس_اقرأ_نص_تابل` | `wolfxl.reader.strings.read_string_table` | دالة |
@@ -1100,12 +1098,6 @@ pip install wolfxl
 | `ولفكسل_ديسكريبتورس_يكسيل_REL_NS` | `wolfxl.descriptors.excel.REL_NS` | ثابت |
 | `ولفكسل_ديسكريبتورس_يكسيل_SHEET_MAIN_NS` | `wolfxl.descriptors.excel.SHEET_MAIN_NS` | ثابت |
 | `ولفكسل_ديفوسيدكسمل` | `wolfxl.DEFUSEDXML` | ثابت |
-| `ولفكسل_ريبورت_MAX_DEPTH` | `wolfxl.report.MAX_DEPTH` | ثابت |
-| `ولفكسل_ريبورت_MAX_PARTS` | `wolfxl.report.MAX_PARTS` | ثابت |
-| `ولفكسل_ريبورت_MAX_PART_BYTES` | `wolfxl.report.MAX_PART_BYTES` | ثابت |
-| `ولفكسل_ريبورت_MAX_TOTAL_BYTES` | `wolfxl.report.MAX_TOTAL_BYTES` | ثابت |
-| `ولفكسل_ريبورت_MAX_يليمينتس` | `wolfxl.report.MAX_ELEMENTS` | ثابت |
-| `ولفكسل_ريبورت_ZIP_ديفلاتيد` | `wolfxl.report.ZIP_DEFLATED` | ثابت |
 | `ولفكسل_ريدير_دراوينجس_IMAGE_NS` | `wolfxl.reader.drawings.IMAGE_NS` | ثابت |
 | `ولفكسل_ريدير_سترينجس_SHEET_MAIN_NS` | `wolfxl.reader.strings.SHEET_MAIN_NS` | ثابت |
 | `ولفكسل_ريدير_يكسيل_ARC_THEME` | `wolfxl.reader.excel.ARC_THEME` | ثابت |
