@@ -1,0 +1,20 @@
+{
+  "name": "wolfxl",
+  "package": "wolfxl",
+  "version": "1.0.0",
+  "title": "مكتبة wolfxl — مكتبة wolfxl للغة APL للغة APL",
+  "description": "مكتبة wolfxl للغة APL. كلمات عربية للغة APL تلف حزمة wolfxl.",
+  "entry": "wolfxl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wolfxl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wolfxl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wolfxl"
+}
